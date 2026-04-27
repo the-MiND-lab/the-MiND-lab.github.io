@@ -1,0 +1,43 @@
+Overview
+
+My research program will advance precision health for neurodivergent children and youth by integrating multimodal data – neuroimaging, genomics, and clinical measures – with cutting-edge data science. Despite decades of research, efforts to identify biological mechanisms and translate findings into effective supports have been limited. Traditional approaches, such as case-control designs and care guided by broad diagnostic labels, have struggled to capture the substantial heterogeneity and overlap in neurobiology, genetics, and phenotype across diagnoses. These challenges underscore the need for precision health approaches that transcend diagnostic boundaries and integrate across biological modalities.
+
+My long-term vision is to transform how we study and support neurodivergent children and youth by (1) identifying predictive biomarkers across neuroimaging, genomics, and clinical data, (2) defining biologically informed subgroups that transcend diagnostic categories and modalities, and (3) translating these insights into personalized, biologically informed interventions. 
+
+Recent research
+
+During my doctoral studies at the University of Toronto and Holland Bloorview Kids Rehabilitation Hospital (supervised by Dr. Azadeh Kushki), I developed machine learning pipelines to better understand heterogeneity in children with neurodevelopmental conditions using large-scale neuroimaging datasets. This work identified biologically defined subgroups with distinct clinical profiles and developed deep learning models that predicted worsening mental health trajectories up to two years in advance. Together, these findings provided some of the earliest evidence that machine learning applied to neuroimaging data can stratify pediatric populations and advance precision health. It has resulted in 15 publications (9 as first author) in journals such as JAMA Psychiatry and Translational Psychiatry. My doctoral research was supported by a CIHR Doctoral Award, received national media attention for its implications in precision health, and was recognized in two international competitions, including first place in Holland 
+
+Bloorview’s
+
+ Pursuit Awards. In addition, I was a co-applicant on two CIHR Operating Grants focused on characterizing heterogeneity in neurodevelopment, demonstrating my ability to secure funding.
+
+Current research
+
+While my doctoral work advanced our understanding of neurobiological heterogeneity, I identified two critical gaps: (1) neurobiology represents only one dimension of variability, with genetics offering important insights; and (2) interventions are needed that directly target identified biological signatures. To address these gaps, I transitioned to the Center for Precision Psychiatry at Massachusetts General Hospital and Harvard Medical School for my postdoctoral fellowship with Drs. Susan Whitfield-Gabrieli and Jordan Smoller. 
+
+Here, I am applying genomic structural equation modeling to disentangle the genetic architecture of externalizing psychopathology, with a focus on uncovering its neurodevelopmental underpinnings. These models clarify shared versus condition-specific genetic risk factors across externalizing conditions, providing key insights into how genetic risk contributes to developmental and mental health outcomes. I am also developing real-time functional magnetic resonance imaging (fMRI)-based neurofeedback as a non-invasive intervention to improve mental health symptoms 
+
+transdiagnostically
+
+. These paradigms directly modulate neural circuitry in vivo, offering personalized, biologically grounded interventions for youth.
+
+Together, these lines of research have expanded my expertise beyond data science and neuroimaging to encompass genetics and personalized intervention design, equipping me with the multimodal and translational toolkit needed to establish a precision health research program.
+
+Future research
+
+At the Bloorview Research Institute, I will establish a research program organized around three interconnected aims:
+
+Aim 1: Characterizing neurodiversity through multimodal integration: A critical gap in understanding the mechanisms underlying neurodiversity is the limited integration of multiple modalities to comprehensively study both neurodivergent and neurotypical development. Much of the existing literature remains siloed, and it is unclear to what extent different biological modalities provide overlapping or distinct information about outcomes. To address this, I will design data science frameworks that integrate neuroimaging (e.g., brain structure and function), genomics, and clinical measures to identify multimodal predictors of developmental and mental health outcomes. This work will determine which modalities best predict which developmental and mental health outcomes, and whether integration offers added value.
+
+Aim 2: Stratifying pediatric populations: Despite growing recognition of the limitations of current diagnostic frameworks, systematic efforts to disentangle heterogeneity and overlap across both diagnostic categories and biological modalities remain limited. Building on Aim 1, I will use unsupervised learning on multimodal biological data to identify transdiagnostic subgroups with shared genetic and neurobiological profiles, and map these to clinical characteristics. This work will provide a new framework for understanding biological variation within neurodiverse populations, informing more tailored approaches to care.
+
+Aim 3: Translating insights into precision interventions: Despite growing insight into the biological mechanisms of neurodivergence, clinical translation into targeted supports remains limited. To bridge this gap, I will leverage findings from the first two aims to inform the design and optimization of precision interventions. This will include advancing real-time neurofeedback to directly target subgroup-specific neural circuitry, as well as developing computational tools to match children with the interventions most likely to benefit them. In doing so, my program will ensure that my research findings are translated into biologically grounded, personalized supports capable of improving outcomes for children, families, and clinical practice.
+
+Funding
+
+My research program is well-positioned to attract competitive funding from multiple agencies. Methodological development in data science and multimodal data integration aligns with NSERC Discovery Grants, while applications to pediatric neurodiversity are directly suited to CIHR Project Grants. The translational and interdisciplinary scope of my program also enables collaborative funding opportunities across biomedical engineering, psychiatry, and neuroscience.
+
+Collaboration
+
+The Bloorview Research Institute provides an ideal environment to advance my research program. Its integration within a pediatric disability hospital, strong emphasis on interdisciplinary collaboration, and commitment to translating discoveries into meaningful outcomes for children and families directly aligns with my research goals. Having trained at the Institute, I am excited to build on existing relationships with BRI scientists, as well as work closely with clinicians and family advisors who bring lived expertise into research. This program will also create opportunities to mentor the next generation of scientists at the intersection of engineering, neuroscience, and precision health. I look forward to contributing to BRI’s leadership in precision health through collaborative, impactful research that improves outcomes for neurodiverse children and youth.

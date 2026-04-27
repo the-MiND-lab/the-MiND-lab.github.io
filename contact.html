@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact · MiND Lab</title>
+<link rel="icon" type="image/png" href="assets/logo/favicon-256.png">
+<link rel="stylesheet" href="assets/site.css?v=14">
+<style>
+  .contact-grid {
+    display: grid; grid-template-columns: 1.2fr 1fr;
+    gap: 64px; align-items: start;
+  }
+  .contact-form {
+    display: flex; flex-direction: column; gap: 18px;
+    padding: 32px;
+    background: var(--paper-2);
+    border: 1px solid var(--rule);
+    border-radius: var(--radius);
+  }
+  .field { display: flex; flex-direction: column; gap: 6px; }
+  .field label { font-family: var(--mono); font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-3); }
+  .field input, .field textarea, .field select {
+    font-family: var(--serif); font-size: 15px;
+    padding: 12px 14px; border: 1px solid var(--rule);
+    background: var(--paper); color: var(--ink);
+    border-radius: var(--radius); outline: none;
+    transition: border-color 160ms ease;
+  }
+  .field input:focus, .field textarea:focus, .field select:focus { border-color: var(--teal); }
+  .field textarea { min-height: 140px; resize: vertical; font-family: var(--serif); line-height: 1.5; }
+
+  .contact-info dt {
+    font-family: var(--mono); font-size: 11px; letter-spacing: 0.15em;
+    text-transform: uppercase; color: var(--ink-3); margin-top: 24px;
+  }
+  .contact-info dd {
+    font-family: var(--sans); font-size: 17px; color: var(--ink);
+    margin: 6px 0 0; letter-spacing: -0.005em; line-height: 1.45;
+  }
+  .contact-info dd em { font-family: var(--serif); font-style: italic; color: var(--ink-2); font-size: 15px; }
+
+  @media (max-width: 900px) { .contact-grid { grid-template-columns: 1fr; gap: 48px; } }
+</style>
+</head>
+<body>
+<div id="site-nav"></div>
+
+<section class="page-hero page-hero--minimal" data-screen-label="01 Page hero">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow" style="margin-bottom: 22px;"><span class="dot"></span>Contact</div>
+      <h1 class="display" style="font-size: clamp(40px, 6vw, 84px); line-height: 1.12;">
+        Let's <em>talk</em>.
+      </h1>
+      <p class="lede" style="margin-top: 28px; max-width: 720px;">
+        Collaborations, prospective trainees, press, family partners — all
+        welcome. Use the form or reach out by email.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="section-tight" data-screen-label="02 Form">
+  <div class="wrap">
+    <div class="contact-grid">
+      <form class="contact-form" id="contact-form" action="https://formspree.io/f/mbdqqzwg" method="POST">
+        <div style="font-family: var(--sans); font-weight: 500; font-size: 18px; letter-spacing: -0.005em;">Write to the lab</div>
+        <div class="field">
+          <label for="c-name">Your name</label>
+          <input id="c-name" name="name" type="text" placeholder="e.g. Jordan Smith" required>
+        </div>
+        <div class="field">
+          <label for="c-email">Email</label>
+          <input id="c-email" name="email" type="email" placeholder="you@institution.ca" required>
+        </div>
+        <div class="field">
+          <label for="c-msg">Message</label>
+          <textarea id="c-msg" name="message" placeholder="Write your message here" required></textarea>
+        </div>
+        <!-- honeypot: real users won't fill this; bots often will -->
+        <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+        <button type="submit" class="btn btn--light" id="c-submit" style="align-self: flex-start;">Send →</button>
+        <div class="thanks" id="c-thanks" style="display:none; padding: 14px 16px; border: 1px solid var(--teal); background: color-mix(in srgb, var(--teal) 10%, transparent); border-radius: var(--radius); font-family: var(--sans); font-size: 14px; color: var(--teal-deep); align-items: center;">
+          ✓ Thanks — your message is on its way. Marlee will get back to you shortly.
+        </div>
+        <div class="error" id="c-error" style="display:none; padding: 14px 16px; border: 1px solid #c24a4a; background: color-mix(in srgb, #c24a4a 8%, transparent); border-radius: var(--radius); font-family: var(--sans); font-size: 14px; color: #8a2a2a;">
+          Something went wrong sending your message. Please email <a href="mailto:mvandewouw@hollandbloorview.ca" style="color: inherit; text-decoration: underline;">mvandewouw@hollandbloorview.ca</a> directly.
+        </div>
+      </form>
+
+      <dl class="contact-info">
+        <dt>Email</dt>
+        <dd><a href="mailto:mvandewouw@hollandbloorview.ca" style="border-bottom: 1px solid var(--teal);">mvandewouw@hollandbloorview.ca</a></dd>
+
+        <dt>Visit</dt>
+        <dd>Bloorview Research Institute<br>
+          Holland Bloorview Kids Rehabilitation Hospital<br>
+          <em>150 Kilgour Road, Toronto, ON M4G 1R8</em></dd>
+
+        <dt>Social</dt>
+        <dd>
+          <a href="https://github.com/the-MiND-lab" target="_blank" rel="noopener" style="margin-right: 14px;">GitHub ↗</a>
+          <a href="https://scholar.google.com/citations?user=DgvHSEsAAAAJ&hl=en&oi=ao" target="_blank" rel="noopener">Google Scholar ↗</a>
+          <a href="https://orcid.org/0000-0002-4505-0306" target="_blank" rel="noopener">ORCID ↗</a>
+        </dd>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<div id="site-footer"></div>
+<div id="tweaks-root"></div>
+
+<script src="assets/site.js"></script>
+<script src="assets/partials.js"></script>
+<script>MiND.mount({ active: 'contact' });
+
+// Formspree async submit — keeps user on page, shows inline success/error
+// TODO post-deploy: confirm first submission triggers Formspree activation email
+// to mvandewouw@hollandbloorview.ca. Preview iframe (sandbox origin) is blocked
+// by Formspree's origin check; the form must be tested from the live GitHub
+// Pages domain (the-mind-lab.github.io) to actually deliver.
+(function(){
+  const form = document.getElementById('contact-form');
+  const submit = document.getElementById('c-submit');
+  const thanks = document.getElementById('c-thanks');
+  const error = document.getElementById('c-error');
+  if (!form) return;
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    thanks.style.display = 'none';
+    error.style.display = 'none';
+    submit.disabled = true;
+    submit.textContent = 'Sending…';
+    try {
+      const res = await fetch(form.action, {
+        method: 'POST',
+        body: new FormData(form),
+        headers: { 'Accept': 'application/json' }
+      });
+      if (res.ok) {
+        form.reset();
+        thanks.style.display = 'flex';
+        submit.textContent = 'Send →';
+        submit.disabled = false;
+      } else {
+        throw new Error('bad response');
+      }
+    } catch (err) {
+      error.style.display = 'block';
+      submit.textContent = 'Send →';
+      submit.disabled = false;
+    }
+  });
+})();
+</script>
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script type="text/babel" src="tweaks-panel.jsx"></script>
+<script type="text/babel" src="tweaks.jsx"></script>
+</body>
+</html>

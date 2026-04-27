@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>People · MiND Lab</title>
+<link rel="icon" type="image/png" href="assets/logo/favicon-256.png">
+<link rel="stylesheet" href="assets/site.css?v=14">
+<style>
+  .pi-card {
+    display: grid; grid-template-columns: minmax(280px, 360px) 1fr;
+    gap: 48px; align-items: start;
+    padding: 48px 0 56px; border-bottom: 1px solid var(--rule);
+  }
+  .pi-card__photo {
+    aspect-ratio: 4 / 5;
+    background: var(--navy);
+    border-radius: var(--radius);
+    position: relative; overflow: hidden;
+    color: var(--teal);
+  }
+  .pi-card__photo img {
+    position: absolute; inset: 0;
+    width: 100%; height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+  .pi-card__name { font-family: var(--sans); font-weight: 300; font-size: clamp(36px, 4vw, 52px); letter-spacing: -0.015em; line-height: 1.05; margin: 0 0 8px; }
+  .pi-card__role { font-family: var(--mono); font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--teal-deep); margin-bottom: 24px; }
+  .pi-card__bio { font-family: var(--serif); font-size: 16px; line-height: 1.6; color: var(--ink-2); max-width: 62ch; text-wrap: pretty;}
+  .pi-card__bio p + p { margin-top: 1em; }
+  .pi-card__links { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 24px; font-family: var(--mono); font-size: 12px; }
+  .pi-card__links a { display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border: 1px solid var(--rule); border-radius: 999px; color: var(--ink-2); letter-spacing: 0.05em; }
+  .pi-card__links a:hover { border-color: var(--teal); color: var(--teal-deep); }
+  @media (max-width: 720px) { .pi-card { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+
+<div id="site-nav"></div>
+
+<section class="page-hero page-hero--minimal" data-screen-label="01 Page hero">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow" style="margin-bottom: 22px;"><span class="dot"></span>People</div>
+      <h1 class="display" style="font-size: clamp(40px, 6vw, 84px); line-height: 1.12;">
+        Our <em>team</em>.
+      </h1>
+      <p class="lede" style="margin-top: 28px; max-width: 720px;">
+        The lab launches in Fall 2026. We're building a small, close-knit team
+        that works across data science, neuroscience, and precision health.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- PI -->
+<section class="section-tight" data-screen-label="02 PI">
+  <div class="wrap">
+    <div class="pi-card">
+      <div class="pi-card__photo">
+        <img src="assets/people/marlee-vandewouw.jpg?v=2" alt="Marlee Vandewouw standing in front of a pediatric MRI scanner at Holland Bloorview" loading="lazy">
+      </div>
+      <div>
+        <div class="eyebrow" style="margin-bottom: 12px;">Principal investigator</div>
+        <h2 class="pi-card__name">Marlee Vandewouw, PhD</h2>
+        <div class="pi-card__role">Scientist · Bloorview Research Institute</div>
+        <div class="pi-card__bio">
+          <p>Marlee Vandewouw, PhD leads the Multimodal Neurodevelopment Lab
+            at the Bloorview Research Institute. Her research program advances
+            precision health for neurodivergent children and youth by
+            integrating neuroimaging, genomics, and clinical data with modern
+            machine learning.</p>
+          <p>Marlee completed her doctorate at the University of Toronto and
+            Holland Bloorview Kids Rehabilitation Hospital under Dr. Azadeh
+            Kushki, where her work developing ML pipelines on large pediatric
+            neuroimaging datasets was recognized with a CIHR Doctoral Award,
+            first place in Holland Bloorview's Pursuit Awards, and national
+            media coverage.</p>
+          <p>Her postdoctoral work at the Center for Precision Psychiatry
+            (Massachusetts General Hospital &amp; Harvard Medical School),
+            with Drs. Susan Whitfield-Gabrieli and Jordan Smoller, expanded
+            her toolkit to genomics and real-time fMRI neurofeedback — laying
+            the foundation for a precision health program that integrates
+            biology with intervention.</p>
+        </div>
+        <div class="pi-card__links">
+          <a href="mailto:mvandewouw@hollandbloorview.ca">✉ Email</a>
+          <a href="https://scholar.google.com/citations?user=DgvHSEsAAAAJ&hl=en&oi=ao" target="_blank" rel="noopener">Google Scholar ↗</a>
+          <a href="https://orcid.org/0000-0002-4505-0306" target="_blank" rel="noopener">ORCID ↗</a>
+          <a href="https://github.com/the-MiND-lab" target="_blank" rel="noopener">GitHub ↗</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Recruiting -->
+<section class="section section--tight" data-screen-label="03 Recruiting">
+  <div class="wrap">
+    <div class="cta-block">
+      <div>
+        <div class="eyebrow" style="color: rgba(232,244,244,0.6); margin-bottom: 16px;"><span class="dot"></span>Recruiting · Fall 2026</div>
+        <h2 class="h2">Building the team.</h2>
+        <p class="body-copy" style="margin-top: 14px;">
+          The lab will welcome graduate students, postdoctoral fellows, and research assistants as we grow.
+        </p>
+      </div>
+      <div class="cta-block__actions">
+        <a href="contact.html" class="btn btn--primary">Contact the lab →</a>
+        <a href="mailto:mvandewouw@hollandbloorview.ca" class="btn btn--ghost">Email Marlee</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div id="site-footer"></div>
+<div id="tweaks-root"></div>
+
+<script src="assets/site.js"></script>
+<script src="assets/partials.js"></script>
+<script>MiND.mount({ active: 'people' });</script>
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script type="text/babel" src="tweaks-panel.jsx"></script>
+<script type="text/babel" src="tweaks.jsx"></script>
+</body>
+</html>

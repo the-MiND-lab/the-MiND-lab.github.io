@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Resources · MiND Lab</title>
+<link rel="icon" type="image/png" href="assets/logo/favicon-256.png">
+<link rel="stylesheet" href="assets/site.css?v=14">
+</head>
+<body>
+<div id="site-nav"></div>
+
+<section class="page-hero" data-screen-label="01 Page hero">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow" style="margin-bottom: 22px;"><span class="dot"></span>Resources</div>
+      <h1 class="display" style="font-size: clamp(40px, 6vw, 84px);">
+        Open <em>code</em> &amp; open data.
+      </h1>
+      <div style="margin-top: 32px; display: inline-flex; align-items: baseline; gap: 14px;">
+        <span style="font-family: var(--mono); font-size: 10.5px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--ink-3);">GitHub</span>
+        <a href="https://github.com/the-MiND-lab" target="_blank" rel="noopener" style="font-family: var(--sans); font-size: 17px; font-weight: 500; color: var(--ink); border-bottom: 1px solid var(--teal);">github.com/the-MiND-lab ↗</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section-tight" data-screen-label="02 Code">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="meta"><h2 class="h2">Code &amp; pipelines.</h2></div>
+      <div></div>
+    </div>
+
+    <div style="border-top: 1px solid var(--rule); padding: 64px 0; text-align: center;">
+      <div class="mono" style="font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--ink-3); margin-bottom: 14px;">Coming soon</div>
+      <p class="body-copy" style="max-width: 52ch; margin: 0 auto;">
+        The lab is just getting started. Code, pipelines, and reproducibility artifacts
+        will land here as our first papers come out. Until then, watch the
+        <a href="https://github.com/the-MiND-lab" target="_blank" rel="noopener" style="border-bottom: 1px solid var(--teal); color: var(--ink);">GitHub org</a>.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="section-tight" data-screen-label="03 Data">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="meta"><h2 class="h2">Datasets.</h2></div>
+      <div></div>
+    </div>
+
+    <div style="border-top: 1px solid var(--rule);">
+      <div class="resource">
+        <div class="resource__icon">DS</div>
+        <div>
+          <div class="resource__title">POND Network · Province of Ontario Neurodevelopmental Network</div>
+          <div class="resource__desc">Large pediatric cohort spanning autism, ADHD, OCD, and typical development — with imaging, cognition, and behavior.</div>
+        </div>
+        <a class="resource__link" href="https://pond-network.ca" target="_blank" rel="noopener">Consortium</a>
+      </div>
+
+      <div class="resource">
+        <div class="resource__icon">DS</div>
+        <div>
+          <div class="resource__title">ABCD Study · Adolescent Brain Cognitive Development</div>
+          <div class="resource__desc">Landmark longitudinal US cohort with imaging, genetics, cognition, and rich phenotyping across adolescence.</div>
+        </div>
+        <a class="resource__link" href="https://abcdstudy.org" target="_blank" rel="noopener">Consortium</a>
+      </div>
+
+      <div class="resource">
+        <div class="resource__icon">DS</div>
+        <div>
+          <div class="resource__title">HBN · Healthy Brain Network</div>
+          <div class="resource__desc">Transdiagnostic pediatric dataset (NYC) with rich phenotyping — a workhorse for subgroup discovery.</div>
+        </div>
+        <a class="resource__link" href="https://healthybrainnetwork.org" target="_blank" rel="noopener">Consortium</a>
+      </div>
+
+      <div class="resource">
+        <div class="resource__icon">DS</div>
+        <div>
+          <div class="resource__title">HCP · Human Connectome Project</div>
+          <div class="resource__desc">Multi-modal neuroimaging across the lifespan — including the HCP-Development study used for longitudinal and transdiagnostic modeling.</div>
+        </div>
+        <a class="resource__link" href="https://www.humanconnectome.org" target="_blank" rel="noopener">Consortium</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<div id="site-footer"></div>
+<div id="tweaks-root"></div>
+
+<script src="assets/site.js"></script>
+<script src="assets/partials.js"></script>
+<script>MiND.mount({ active: 'resources' });</script>
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script type="text/babel" src="tweaks-panel.jsx"></script>
+<script type="text/babel" src="tweaks.jsx"></script>
+</body>
+</html>
